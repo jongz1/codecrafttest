@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CodeCraft - Página de prototipo para proyecto de Chung</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#3B82F6", // rgb(59, 130, 246)
+              "secondary": "#10B981", // rgb(16, 185, 129)
+              "background-light": "#F9FAFB", // rgb(249, 250, 251)
+              "background-dark": "#111827", // rgb(17, 24, 39)
+              "text-light": "#111827",
+              "text-dark": "#F9FAFB",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="flex flex-col items-center">
+<!-- TopNavBar -->
+<div class="w-full max-w-6xl px-4 sm:px-6 lg:px-8 sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<header class="flex h-20 items-center justify-between whitespace-nowrap border-b border-gray-200 dark:border-gray-700">
+<div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">CodeCraft</h2>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="pagina_html.html">HTML</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="pagina_css.html">CSS</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="pagina_javascript.html">JavaScript</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Iniciar Sesión</a>
+</nav>
+</header>
+</div>
+<!-- Main Content -->
+<main class="w-full max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32">
+<!-- HeroSection -->
+<section class="w-full">
+<div class="flex min-h-[520px] flex-col gap-8 rounded-lg bg-cover bg-center bg-no-repeat items-center justify-center px-4 pb-10 text-center" data-alt="Abstract background image with code snippets and geometric shapes" style='background-image: linear-gradient(rgba(17, 24, 39, 0.7) 0%, rgba(17, 24, 39, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDW_-2UQdD6MCoBg1BlvMphZioEnK6D-Q6Vpu7420V9yen1ogO-ObWpAA1Eob8DLxKFz9-9zcFfl8cgKa8WWly1r5E0hrJ97KYdhVc6l-oxM1BT3UdL-uzmnHKKIna3lFQOdE9XK7DSUwHIVuN5Gu8y-noHLq5es81qbtrccinK2TbUULjufXYKSEa5tnJ-_XhuzCJoKNP8J0qpYuWN_AXw1iYkEVbXe5XrPaBYCwlf7a2pt2dyECYzGF4eHBT29TXAjq5kziz388E");'>
+<div class="flex flex-col gap-4 max-w-3xl">
+<h1 class="text-white text-4xl font-black leading-tight tracking-tighter md:text-6xl">
+                                Tu viaje para dominar el desarrollo web comienza aquí
+                            </h1>
+<h2 class="text-gray-300 text-base font-normal leading-normal md:text-xl">
+                                Aprende a construir aplicaciones web modernas con nuestros cursos interactivos, proyectos reales y una comunidad de apoyo.
+                            </h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-wide hover:bg-primary/90 transition-colors">
+<span class="truncate">¡Comienza a Aprender!</span>
+</button>
+</div>
+</section>
+<!-- FeatureSection -->
+<section class="w-full flex flex-col gap-10 py-16 sm:py-24">
+<div class="flex flex-col gap-4 text-center">
+<h2 class="text-3xl font-bold tracking-tight md:text-4xl">
+                          ¿Por qué aprender con CodeCraft?
+                        </h2>
+<p class="text-gray-600 dark:text-gray-400 text-lg max-w-3xl mx-auto">
+                          Te ofrecemos las herramientas y el apoyo que necesitas para tener éxito en el mundo del desarrollo web.
+                        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="flex flex-1 flex-col gap-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 text-center items-center">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">code_blocks</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold">Aprendizaje Práctico</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Construye proyectos del mundo real desde el primer día para solidificar tus conocimientos.</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 text-center items-center">
+<div class="flex items-center justify-center size-12 rounded-full bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold">Comunidad de Apoyo</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Conecta con otros estudiantes y mentores experimentados que te ayudarán en tu camino.</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 text-center items-center">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">timeline</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold">Rutas Flexibles</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Aprende a tu propio ritmo con rutas de aprendizaje diseñadas para todos los niveles.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Course Preview Section -->
+<section class="w-full flex flex-col gap-8">
+<!-- SectionHeader -->
+<div class="text-center">
+<h2 class="text-3xl font-bold tracking-tight md:text-4xl">Explora Nuestros Temas Principales</h2>
+</div>
+<!-- ImageGrid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<a class="flex flex-col gap-4 pb-4 group" href="#">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="A creative representation of HTML code structure" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjx20uTaNnD8ztUPfEPObU0GqBiI4uIssC6CLvYZWMZT96JigX5Ci5cFX1iYPXx5JOReTvW0YmA5RDgZU1P0Jubp6d-GmoXZSQUaHFKyYu-xd2vxptQBRdAmuhYP63Nm8ph0LoP82MfDeKX12N2RlNE_F0EHIGaoQ2Q0wl8UzedOFXkVXdaxmB7_dhKsftCJHKFMaZxqZR7jwhk9gEwi1Num19kd4GTvTFi5XU7nAnUFE446Wi5cKqWT45m6qaQdXj9b-k_p9EqKI");'></div>
+</div>
+<div>
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">HTML</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Aprende a estructurar el contenido de la web con el lenguaje de marcado fundamental.</p>
+</div>
+</a>
+<a class="flex flex-col gap-4 pb-4 group" href="#">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="An abstract design showing CSS color palettes and layouts" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCV3UMjh2OdPROAbNQ77DB-EO852sl9d5t3NH4zrme4Wj6zY11OIycIUtXYA9v0t5P205Ez9h0rE_RHoQCdsmIhqnz9F4pEGpj46ZU_If0_RwCetDF6ASJS3GRsoI5_hKURqxBbbdRMbfQb1JZpMP_svx4CGN1RpT-yEgYLlmDwwfEafa-e0oJfWizLX8ZJCc5mpLqA067I-QFnKWkoRpKvKENt9Xmx3lyDJLPGtVG0VhwBsfJ-w19C1np0Z02vqHrZfgq_4LL_PcQ");'></div>
+</div>
+<div>
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">CSS</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Domina el arte de diseñar y estilizar sitios web para crear interfaces atractivas.</p>
+</div>
+</a>
+<a class="flex flex-col gap-4 pb-4 group" href="#">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="JavaScript code on a screen with glowing effects" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCC1mJqAkcaqTL7DIqaebKF2UULbH25uyI8La76Zz_EtIzaiNLChgn0XlOC_MIyDKptOtUwEO_LhutxiaHi3uoLslOJ82aB2qifNvR-VgJt18tzgXTdCwLTOyhsCaU_jH6Ysx03SxZB-pqkYFtWuC2AF-l44LYaOc7SBKJ1Xlmc2BCD2hyGECG1y2LXiYzeZw6m4UqtcPyQATGnzEbTfEIhFJTYCev8I_t4NJHPYLeBmjjzng8iDeuCvHhWJ4jXfSAJ3QSHGxHz0TU");'></div>
+</div>
+<div>
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">JavaScript</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Añade interactividad y lógica a tus aplicaciones para una experiencia de usuario dinámica.</p>
+</div>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
+<div class="w-full max-w-6xl mx-auto py-8 px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-3">
+<div class="size-5 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<span class="font-bold">CodeCraft</span>
+</div>
+<div class="flex items-center gap-4">
+<a class="text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a class="text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12.019c0 4.916 3.605 8.992 8.337 9.875v-7.004H7.953V12.02h2.384V9.79c0-2.36 1.41-3.665 3.568-3.665 1.025 0 2.115.183 2.115.183v2.243h-1.15c-1.144 0-1.51.715-1.51 1.445V12.02h2.52l-.4 2.869h-2.12V21.89c4.732-.883 8.337-4.96 8.337-9.87C22 6.477 17.523 2 12 2z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">© 2024 CodeCraft. Todos los derechos reservados.</p>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
